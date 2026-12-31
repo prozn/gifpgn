@@ -34,6 +34,9 @@ classifiers = [
     "Programming Language :: Python :: 3.14"
 ]
 
+[project.scripts]
+gifpgn = "gifpgn.__main__:main"
+
 [project.urls]
 Homepage = "http://github.com/prozn/gifpgn"
 Documentation = "http://gifpgn.readthedocs.io"

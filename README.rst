@@ -135,6 +135,25 @@ Install with pip:
     pip install gifpgn
 
 
+Command line
+------------
+
+Render the first game in a UTF-8 PGN file without writing a Python script:
+
+.. code-block:: console
+
+    $ gifpgn games.pgn first.gif
+    $ gifpgn games.pgn second.gif --game 2 --flip --headers --arrows --size 320 --duration 0.25
+    $ python -m gifpgn - - < games.pgn > first-from-stdin.gif
+
+Game numbers start at 1. The board size is in pixels (rounded down to a multiple of 8),
+and the frame duration is in seconds. The default is a 480-pixel board with half a second
+per move, viewed from White's side.
+
+Use ``-`` for standard input or binary standard output. When given a filename, gifpgn
+creates a new file and will not overwrite an existing one. Run ``gifpgn --help`` for options.
+
+
 Documentation
 -------------
 
